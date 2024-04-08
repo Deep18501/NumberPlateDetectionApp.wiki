@@ -1,5 +1,5 @@
 App Link :-https://drive.google.com/file/d/1UzB_WQl03xqwXOiH7-hbsyPIXdeO7G6A/view?usp=sharing
-# Welcome to the EasyMateApp wiki!
+# Welcome to the EntryMateApp wiki!
 
 Traditional entry systems, relying on manual processes and outdated technologies, are susceptible to errors and inefficiencies. The University Vehicle Entry App addresses these issues by implementing modern technologies such as numberplate recognition and comprehensive user authentication systems.
 
