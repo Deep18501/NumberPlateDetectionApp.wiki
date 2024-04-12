@@ -7,6 +7,7 @@ Traditional entry systems, relying on manual processes and outdated technologies
 
 ### Admin login screen
 ![admin login screen](https://github.com/Deep18501/NumberPlateDetectionApp/blob/main/gitimages/admin%20login.jpg)
+
 username == "200010010",password == "Dcrust@123" only for admin
 
 ### Vehicle detection screen
