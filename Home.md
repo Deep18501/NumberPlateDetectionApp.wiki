@@ -25,6 +25,7 @@ Traditional entry systems, relying on manual processes and outdated technologies
 ### User Login Screens
 ![User Login Screens](https://github.com/Deep18501/NumberPlateDetectionApp/blob/main/gitimages/ct6.jpg)
 ![User Login Screens](https://github.com/Deep18501/NumberPlateDetectionApp/blob/main/gitimages/ct7.jpg)
+username == "200010010",password == "Dcrust@123" only for admin
 
 ### User Profile Screen
 ![User Profile Screens](https://github.com/Deep18501/NumberPlateDetectionApp/blob/main/gitimages/ct8.jpg)
